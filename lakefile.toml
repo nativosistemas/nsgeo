@@ -1,0 +1,6 @@
+name = "nsgeo"
+version = "0.1.0"
+defaultTargets = ["NSGeo"]
+
+[[lean_lib]]
+name = "NSGeo"
